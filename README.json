@@ -23,7 +23,7 @@
                     "open_issues": 319,
                     "owner": "OpenGVLab",
                     "repo": "InternVL",
-                    "stars": 10175,
+                    "stars": 10176,
                     "topics": [
                       "gpt",
                       "gpt-4o",
@@ -54,10 +54,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T14:49:39Z",
-                    "open_issues": 66,
+                    "open_issues": 67,
                     "owner": "OpenBMB",
                     "repo": "MiniCPM-V",
-                    "stars": 27220,
+                    "stars": 27225,
                     "topics": [
                       "minicpm",
                       "minicpm-o",
@@ -83,7 +83,7 @@
                     "open_issues": 79,
                     "owner": "PaddlePaddle",
                     "repo": "ERNIE",
-                    "stars": 7745,
+                    "stars": 7744,
                     "topics": [
                       "ernie",
                       "ernie-45",
@@ -132,7 +132,7 @@
                     "open_issues": 319,
                     "owner": "OpenGVLab",
                     "repo": "InternVL",
-                    "stars": 10175,
+                    "stars": 10176,
                     "topics": [
                       "gpt",
                       "gpt-4o",
@@ -166,7 +166,7 @@
                     "open_issues": 6,
                     "owner": "VITA-MLLM",
                     "repo": "Long-VITA",
-                    "stars": 373,
+                    "stars": 375,
                     "topics": [
                       "long-context",
                       "mllm",
@@ -188,10 +188,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-01-30T04:47:30Z",
-                    "open_issues": 444,
+                    "open_issues": 446,
                     "owner": "QwenLM",
                     "repo": "Qwen3-VL",
-                    "stars": 20284,
+                    "stars": 20289,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:56.946Z"
@@ -255,10 +255,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-01-30T04:47:30Z",
-                    "open_issues": 444,
+                    "open_issues": 446,
                     "owner": "QwenLM",
                     "repo": "Qwen3-VL",
-                    "stars": 20284,
+                    "stars": 20289,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:56.946Z"
@@ -297,10 +297,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T14:49:39Z",
-                    "open_issues": 66,
+                    "open_issues": 67,
                     "owner": "OpenBMB",
                     "repo": "MiniCPM-V",
-                    "stars": 27220,
+                    "stars": 27225,
                     "topics": [
                       "minicpm",
                       "minicpm-o",
@@ -368,7 +368,7 @@
                     "open_issues": 319,
                     "owner": "OpenGVLab",
                     "repo": "InternVL",
-                    "stars": 10175,
+                    "stars": 10176,
                     "topics": [
                       "gpt",
                       "gpt-4o",
@@ -517,7 +517,7 @@
                     "open_issues": 15,
                     "owner": "RenShuhuai-Andy",
                     "repo": "TimeChat",
-                    "stars": 429,
+                    "stars": 430,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:56.946Z"
@@ -606,7 +606,7 @@
                     "open_issues": 126,
                     "owner": "PKU-YuanGroup",
                     "repo": "Video-LLaVA",
-                    "stars": 3509,
+                    "stars": 3510,
                     "topics": [
                       "instruction-tuning",
                       "large-vision-language-model",
@@ -656,7 +656,7 @@
                     "language": "Python",
                     "license": "CC-BY-4.0",
                     "last_commit": "2026-09-05T16:57:07Z",
-                    "open_issues": 29,
+                    "open_issues": 28,
                     "owner": "mbzuai-oryx",
                     "repo": "Video-ChatGPT",
                     "stars": 1516,
@@ -778,7 +778,7 @@
                     "open_issues": 112,
                     "owner": "OpenGVLab",
                     "repo": "LLaMA-Adapter",
-                    "stars": 5909,
+                    "stars": 5908,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:56.946Z"
@@ -806,7 +806,7 @@
                     "open_issues": 10,
                     "owner": "JoeLeelyf",
                     "repo": "OVO-Bench",
-                    "stars": 177,
+                    "stars": 178,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:51:56.946Z"
@@ -848,7 +848,7 @@
                     "open_issues": 60,
                     "owner": "VITA-MLLM",
                     "repo": "VITA",
-                    "stars": 2542,
+                    "stars": 2541,
                     "topics": [
                       "large-multimodal-models",
                       "multimodal-large-language-models",
@@ -1024,11 +1024,11 @@
                         "id": 725956246,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-30T09:53:47Z",
-                        "open_issues": 351,
+                        "last_commit": "2026-12-03T03:03:13Z",
+                        "open_issues": 350,
                         "owner": "open-compass",
                         "repo": "VLMEvalKit",
-                        "stars": 4513,
+                        "stars": 4512,
                         "topics": [
                           "chatgpt",
                           "claude",
@@ -1141,7 +1141,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:59:53.678Z",
+    "last_updated": "2026-12-03T04:10:35.925Z",
     "original_repository_info": {
       "archived": false,
       "description": ":fire: :fire: :fire: Awesome MLLMs/Benchmarks for Short/Long/Streaming Video Understanding :video_camera:",
